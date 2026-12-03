@@ -1,0 +1,5 @@
+{
+  "Qué preocupa a los conductores": "«Encontrar el lugar» es el tema con más reseñas negativas (60%).",
+  "Qué publican los anfitriones": "Las 4 clases de espacio se distinguen con 82% de exactitud usando solo 3 dimensiones LDA → se puede autoetiquetar la foto al publicar.",
+  "Cuántas reservas habrá": "SARIMA(1,0,1)(1,1,1)_7 + evento (X) pronostica 62 reservas/día en promedio; el día del evento el IC 95 % llega a 202 contra 119 cajones."
+}

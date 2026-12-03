@@ -1,0 +1,21 @@
+nombre,ruta,zona,origen,tipo,formato,num_archivos,tamano_kb,fecha,responsable,descripcion
+alertas_capacidad.json,curated/alertas_capacidad.json,curated,Notebook de análisis,Tabular / JSON,.json,1,0.2,2026-12-03,Jorge Emanuel Frías,Resultados listos para el producto
+comparativa_reduccion.csv,curated/comparativa_reduccion.csv,curated,Notebook de análisis,Tabular / JSON,.csv,1,0.5,2026-12-03,Jorge Emanuel Frías,Resultados listos para el producto
+pronostico_reservas_dic2026.csv,curated/pronostico_reservas_dic2026.csv,curated,Notebook de análisis,Tabular / JSON,.csv,1,0.7,2026-12-03,Jorge Emanuel Frías,Resultados listos para el producto
+respuesta_pregunta.json,curated/respuesta_pregunta.json,curated,Notebook de análisis,Tabular / JSON,.json,1,0.4,2026-12-03,Jorge Emanuel Frías,Resultados listos para el producto
+temas_resenas_nmf.json,curated/temas_resenas_nmf.json,curated,Notebook de análisis,Tabular / JSON,.json,1,1.4,2026-12-03,Jorge Emanuel Frías,Resultados listos para el producto
+audio_caracteristicas.csv,processed/audio_caracteristicas.csv,processed,Notebook de análisis,Tabular,.csv,1,13.8,2026-12-03,Jorge Emanuel Frías,Datos limpios y matrices de características
+imagenes_hog.csv,processed/imagenes_hog.csv,processed,Notebook de análisis,Tabular,.csv,1,4082.7,2026-12-03,Jorge Emanuel Frías,Datos limpios y matrices de características
+resenas_limpias.csv,processed/resenas_limpias.csv,processed,Notebook de análisis,Tabular,.csv,1,64.6,2026-12-03,Jorge Emanuel Frías,Datos limpios y matrices de características
+serie_reservas_limpia.csv,processed/serie_reservas_limpia.csv,processed,Notebook de análisis,Tabular,.csv,1,10.5,2026-12-03,Jorge Emanuel Frías,Datos limpios y matrices de características
+texto_tfidf.csv,processed/texto_tfidf.csv,processed,Notebook de análisis,Tabular,.csv,1,204.5,2026-12-03,Jorge Emanuel Frías,Datos limpios y matrices de características
+alarma_auto,raw/audio/alarma_auto/,raw,App móvil · reporte de incidente,Audio,.wav,10,768.3,2026-12-03,Jorge Emanuel Frías,Audios adjuntos a reportes de incidente (simulados)
+claxon,raw/audio/claxon/,raw,App móvil · reporte de incidente,Audio,.wav,10,1152.9,2026-12-03,Jorge Emanuel Frías,Audios adjuntos a reportes de incidente (simulados)
+motor,raw/audio/motor/,raw,App móvil · reporte de incidente,Audio,.wav,10,1552.6,2026-12-03,Jorge Emanuel Frías,Audios adjuntos a reportes de incidente (simulados)
+multitud_evento,raw/audio/multitud_evento/,raw,App móvil · reporte de incidente,Audio,.wav,10,1003.0,2026-12-03,Jorge Emanuel Frías,Audios adjuntos a reportes de incidente (simulados)
+cochera_techada,raw/imagenes/cochera_techada/,raw,App móvil · paso Describir,Imagen,.png,30,2002.8,2026-12-03,Jorge Emanuel Frías,Fotos de espacios publicadas por anfitriones (simuladas)
+frente_calle,raw/imagenes/frente_calle/,raw,App móvil · paso Describir,Imagen,.png,30,2048.3,2026-12-03,Jorge Emanuel Frías,Fotos de espacios publicadas por anfitriones (simuladas)
+lote_descubierto,raw/imagenes/lote_descubierto/,raw,App móvil · paso Describir,Imagen,.png,30,1914.7,2026-12-03,Jorge Emanuel Frías,Fotos de espacios publicadas por anfitriones (simuladas)
+subterraneo,raw/imagenes/subterraneo/,raw,App móvil · paso Describir,Imagen,.png,30,1768.1,2026-12-03,Jorge Emanuel Frías,Fotos de espacios publicadas por anfitriones (simuladas)
+reservas_diarias.csv,raw/series/reservas_diarias.csv,raw,MongoDB · colección reservas,Serie de tiempo,.csv,1,8.6,2026-12-03,Jorge Emanuel Frías,Reservas diarias zona beta Estadio Jalisco (simuladas)
+resenas.csv,raw/texto/resenas.csv,raw,App móvil · pantalla de calificación,Texto,.csv,1,54.0,2026-12-03,Jorge Emanuel Frías,Reseñas de conductores (simuladas)

@@ -1,0 +1,84 @@
+{
+  "temas": {
+    "Atención del anfitrión": [
+      "anfitrion",
+      "abri",
+      "llegu",
+      "despu",
+      "estuv",
+      "cuid",
+      "cuant",
+      "carro",
+      "porton",
+      "tiemp"
+    ],
+    "Confianza al dejar el coche": [
+      "vigilanci",
+      "confianz",
+      "deje",
+      "coch",
+      "cuadra",
+      "camin",
+      "igual",
+      "foto",
+      "oficial",
+      "barat"
+    ],
+    "Salida y cobros": [
+      "call",
+      "salid",
+      "altern",
+      "rapid",
+      "cobran",
+      "carr",
+      "nadi",
+      "pagu",
+      "meno",
+      "tranquil"
+    ],
+    "Encontrar el lugar": [
+      "encontr",
+      "entr",
+      "vuelta",
+      "varia",
+      "facil",
+      "cualquier",
+      "camara",
+      "minuto",
+      "esper",
+      "veint"
+    ],
+    "Seguridad de la cochera": [
+      "senti",
+      "segur",
+      "cocher",
+      "camar",
+      "porton",
+      "llav",
+      "cerr",
+      "cuadra",
+      "camin",
+      "problem"
+    ],
+    "Precio y tamaño del espacio": [
+      "preci",
+      "cercani",
+      "just",
+      "franelero",
+      "compar",
+      "buen",
+      "espaci",
+      "ampli",
+      "cabe",
+      "camionet"
+    ]
+  },
+  "pct_negativas": {
+    "Encontrar el lugar": 60.0,
+    "Salida y cobros": 41.4,
+    "Seguridad de la cochera": 30.6,
+    "Precio y tamaño del espacio": 24.5,
+    "Confianza al dejar el coche": 20.0,
+    "Atención del anfitrión": 15.6
+  }
+}

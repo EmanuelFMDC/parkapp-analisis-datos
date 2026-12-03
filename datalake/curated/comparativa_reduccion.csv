@@ -1,0 +1,5 @@
+Técnica,Dato,Dim. antes,Dim. después,Supervisada,Hallazgo para ParkApp
+PCA,Audio (16 caract.),16,4,No,"4 componentes guardan el 90 %; PC1 = «brillo» del sonido, separa graves de agudos"
+NMF,Texto (TF-IDF),141,6,No,6 temas interpretables; el de más quejas es «Encontrar el lugar» (60% negativas)
+ICA,Audio mezclado (3 señales),3,3,No,"Recupera claxon, alarma y motor con |r| ≥ 0.998; PCA se queda en |r| ≤ 0.82"
+LDA,Imágenes (HOG),1764,3,Sí,Exactitud 81.7% con 3 dim vs 85.8% con 1764

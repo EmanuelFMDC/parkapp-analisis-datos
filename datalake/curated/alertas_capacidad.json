@@ -1,0 +1,9 @@
+{
+  "modelo": "SARIMA(1,0,1)(1,1,1)_7 + evento (X)",
+  "aic": 2858.44,
+  "capacidad": 119,
+  "dias_en_riesgo": [
+    "2026-12-12"
+  ],
+  "regla": "alerta si el límite superior del IC 95 % supera los cajones publicados"
+}

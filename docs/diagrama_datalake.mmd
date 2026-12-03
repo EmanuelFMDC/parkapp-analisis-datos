@@ -1,0 +1,28 @@
+%%{init: {"theme":"neutral","flowchart":{"nodeSpacing":28,"rankSpacing":38}}}%%
+flowchart LR
+    subgraph APP["ParkApp (producción)"]
+        direction TB
+        RN["App móvil<br/>React Native"]
+        GW["API Gateway<br/>Node.js"]
+        CORE["FastAPI Core<br/>(espacios, reservas)"]
+        DB[("MongoDB Atlas<br/>reservas, reseñas")]
+        RN --> GW --> CORE --> DB
+    end
+    subgraph LAKE["Data Lake · Google Cloud Storage"]
+        direction TB
+        RAW["raw / bronce<br/>.png .wav .csv originales"]
+        PROC["processed / plata<br/>texto limpio, TF-IDF,<br/>MFCC, HOG, serie limpia"]
+        CUR["curated / oro<br/>temas NMF, pronóstico,<br/>alertas de capacidad"]
+        CAT["catalogo_datos.csv"]
+        RAW --> PROC --> CUR
+        CAT -.- RAW
+    end
+    JOB["Job de análisis<br/>(notebook / Cloud Run Job, diario)"]
+    ADM["Panel de administrador<br/>y alertas"]
+    RN -- "fotos y audios (subida directa)" --> RAW
+    DB -- "export diario: reseñas y reservas" --> RAW
+    RAW --> JOB
+    JOB -- "escribe" --> PROC
+    JOB -- "escribe" --> CUR
+    CUR -- "lee pronóstico y temas" --> CORE
+    CORE --> ADM
