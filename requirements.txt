@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+scikit-learn
+scikit-image
+matplotlib
+pillow
+# opcionales (solo para la celda de validación cruzada y para abrir el notebook)
+statsmodels
+jupyter
