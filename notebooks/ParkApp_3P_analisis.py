@@ -1,6 +1,6 @@
 # %% [markdown]
 # # ParkApp · Análisis de datos aplicado al proyecto (Tercer parcial)
-# **Jorge Emanuel Frías Martín del Campo · 23310025 · 7° B · CETI**
+# **Jorge Emanuel Frías Martín del Campo · 23310025 · Gabriel Alejandro Martínez Ascencio · 23310026 · 7° B · CETI**
 #
 # **Pregunta de análisis:** *¿Qué preocupa a los conductores cuando rentan un cajón en ParkApp, qué tipos de espacio
 # publican los anfitriones y cuántas reservas habrá en la zona del Estadio Jalisco en las próximas semanas, para saber

@@ -72,14 +72,14 @@ c.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 240, l
   children: [new TextRun({ text: "ParkApp: análisis de reseñas, fotos de espacios, audios de incidentes y pronóstico de reservas", bold: true, size: 34 })] }));
 c.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 1200 },
   children: [new TextRun({ text: "Actividad integradora del tercer parcial - Reporte técnico", size: 24 })] }));
-const portada = [["Alumno", "Jorge Emanuel Frías Martín del Campo"], ["Registro", "23310025"], ["Grupo", "7° B"],
+const portada = [["Alumnos", "Jorge Emanuel Frías Martín del Campo · 23310025"], ["", "Gabriel Alejandro Martínez Ascencio · 23310026"], ["Grupo", "7° B"],
   ["Profesor", "Cesar Octavio Villaseñor Martínez"], ["Proyecto", "ParkApp (proyecto de séptimo semestre)"], ["Fecha", "5 de diciembre de 2026"]];
 const nb = { style: BorderStyle.NONE };
-c.push(new Table({ width: { size: 6600, type: WidthType.DXA }, columnWidths: [1800, 4800], alignment: AlignmentType.CENTER,
+c.push(new Table({ width: { size: 7200, type: WidthType.DXA }, columnWidths: [1600, 5600], alignment: AlignmentType.CENTER,
   rows: portada.map(([a, b]) => new TableRow({ children: [
-    new TableCell({ width: { size: 1800, type: WidthType.DXA }, borders: { top: nb, bottom: nb, left: nb, right: nb },
+    new TableCell({ width: { size: 1600, type: WidthType.DXA }, borders: { top: nb, bottom: nb, left: nb, right: nb },
       children: [new Paragraph({ children: [new TextRun({ text: a, bold: true })] })] }),
-    new TableCell({ width: { size: 4800, type: WidthType.DXA }, borders: { top: nb, bottom: nb, left: nb, right: nb },
+    new TableCell({ width: { size: 5600, type: WidthType.DXA }, borders: { top: nb, bottom: nb, left: nb, right: nb },
       children: [new Paragraph({ children: [new TextRun(b)] })] }),
   ] })) }));
 c.push(new Paragraph({ children: [new PageBreak()] }));
@@ -165,7 +165,7 @@ c.push(B("**HU-4. Desglose del cobro antes de pagar.** *Como conductor, quiero v
 c.push(P("**Referencias:** T. Hastie, R. Tibshirani y J. Friedman, *The Elements of Statistical Learning*, 2.ª ed., Springer, 2009; G. E. P. Box, G. M. Jenkins, G. C. Reinsel y G. M. Ljung, *Time Series Analysis: Forecasting and Control*, 5.ª ed., Wiley, 2015; D. D. Lee y H. S. Seung, «Learning the parts of objects by non-negative matrix factorization», *Nature*, vol. 401, pp. 788–791, 1999; A. Hyvärinen y E. Oja, «Independent component analysis: algorithms and applications», *Neural Networks*, vol. 13, pp. 411–430, 2000; F. Pedregosa et al., «Scikit-learn: Machine learning in Python», *JMLR*, vol. 12, pp. 2825–2830, 2011.", { spacing: { before: 160, after: 80, line: 276 } }));
 
 const doc = new Document({
-  creator: "Jorge Emanuel Frías Martín del Campo", title: "ParkApp - Análisis de datos aplicado al proyecto",
+  creator: "Jorge Emanuel Frías Martín del Campo; Gabriel Alejandro Martínez Ascencio", title: "ParkApp - Análisis de datos aplicado al proyecto",
   styles: {
     default: { document: { run: { font: FONT, size: 22 } } },
     paragraphStyles: [
@@ -182,7 +182,7 @@ const doc = new Document({
   sections: [{
     properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 1300, right: 1440, bottom: 1300, left: 1440 } }, titlePage: true },
     headers: { default: new Header({ children: [new Paragraph({ alignment: AlignmentType.RIGHT,
-      children: [new TextRun({ text: "ParkApp - Análisis de datos - 23310025", size: 16 })] })] }) },
+      children: [new TextRun({ text: "ParkApp - Análisis de datos - 23310025 / 23310026", size: 16 })] })] }) },
     footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT,
       children: [new TextRun({ text: "Página ", size: 16 }), new TextRun({ children: [PageNumber.CURRENT], size: 16 })] })] }) },
     children: c,
