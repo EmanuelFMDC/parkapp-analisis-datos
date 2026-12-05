@@ -1,6 +1,7 @@
 # ParkApp · Análisis de datos aplicado al proyecto (3er parcial)
 
-Jorge Emanuel Frías Martín del Campo (23310025) · Gabriel Alejandro Martínez Ascencio (23310026) · 7° B · CETI
+Jorge Emanuel Frías Martín del Campo (23310025) · 
+Gabriel Alejandro Martínez Ascencio (23310026) · 7° B · CETI
 
 Pregunta: *¿Qué preocupa a los conductores cuando rentan un cajón, qué tipos de espacio publican los anfitriones y cuántas
 reservas habrá en la zona del Estadio Jalisco, para saber si los cajones publicados alcanzan?*
